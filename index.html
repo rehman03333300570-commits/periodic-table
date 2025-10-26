@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Periodic Table</title>
+<style>
+  table {
+    border-collapse: collapse;
+    text-align: center;
+    font-family: Arial, sans-serif;
+  }
+  td {
+    width: 50px;
+    height: 50px;
+    font-weight: bold;
+    border: 1px solid rgba(8, 45, 56, 0.082);
+  }
+  /* Updated colors */
+  .s { background-color: #A2E8B5; } /* Light Green */
+  .p { background-color: #F4AFFD; } /* Light Purple */
+  .d { background-color: #9BD0FC; } /* Light Blue */
+  .f { background-color: #F1A663; } /* Light Orange */
+
+  /* Remove border between H and He */
+  .no-border {
+    border: none;
+  }
+</style>
+</head>
+<body>
+
+<h2 align="center">Periodic Table</h2>
+
+<table width="80%" align="center">
+  <tr>
+    <td class="s"><b>H</b></td>
+    <td colspan="2" class="no-border"></td>
+    <td colspan="2" bgcolor="#A2E8B5">s block</td>
+    <td colspan="2" bgcolor="#9BD0FC">d block</td>
+    <td colspan="10" class="no-border"></td>
+    <td class="p"><b>He</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>Li</b></td>
+    <td class="s"><b>Be</b></td>
+    <td colspan="1" class="no-border"></td>
+    <td colspan="2" bgcolor="#F4AFFD">p block</td>
+    <td colspan="2" bgcolor="#F1A66">f block</td>
+    <td colspan="5" class="no-border"></td>
+    <td class="p"><b>B</b></td>
+    <td class="p"><b>C</b></td>
+    <td class="p"><b>N</b></td>
+    <td class="p"><b>O</b></td>
+    <td class="p"><b>F</b></td>
+    <td class="p"><b>Ne</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>Na</b></td>
+    <td class="s"><b>Mg</b></td>
+    <td colspan="10" class="no-border"></td>
+    <td class="p"><b>Al</b></td>
+    <td class="p"><b>Si</b></td>
+    <td class="p"><b>P</b></td>
+    <td class="p"><b>S</b></td>
+    <td class="p"><b>Cl</b></td>
+    <td class="p"><b>Ar</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>K</b></td>
+    <td class="s"><b>Ca</b></td>
+    <td class="d"><b>Sc</b></td>
+    <td class="d"><b>Ti</b></td>
+    <td class="d"><b>V</b></td>
+    <td class="d"><b>Cr</b></td>
+    <td class="d"><b>Mn</b></td>
+    <td class="d"><b>Fe</b></td>
+    <td class="d"><b>Co</b></td>
+    <td class="d"><b>Ni</b></td>
+    <td class="d"><b>Cu</b></td>
+    <td class="d"><b>Zn</b></td>
+    <td class="p"><b>Ga</b></td>
+    <td class="p"><b>Ge</b></td>
+    <td class="p"><b>As</b></td>
+    <td class="p"><b>Se</b></td>
+    <td class="p"><b>Br</b></td>
+    <td class="p"><b>Kr</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>Rb</b></td>
+    <td class="s"><b>Sr</b></td>
+    <td class="d"><b>Y</b></td>
+    <td class="d"><b>Zr</b></td>
+    <td class="d"><b>Nb</b></td>
+    <td class="d"><b>Mo</b></td>
+    <td class="d"><b>Tc</b></td>
+    <td class="d"><b>Ru</b></td>
+    <td class="d"><b>Rh</b></td>
+    <td class="d"><b>Pd</b></td>
+    <td class="d"><b>Ag</b></td>
+    <td class="d"><b>Cd</b></td>
+    <td class="p"><b>In</b></td>
+    <td class="p"><b>Sn</b></td>
+    <td class="p"><b>Sb</b></td>
+    <td class="p"><b>Te</b></td>
+    <td class="p"><b>I</b></td>
+    <td class="p"><b>Xe</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>Cs</b></td>
+    <td class="s"><b>Ba</b></td>
+    <td class="d"><b></b></td> 
+    <td class="d"><b>Hf</b></td>
+    <td class="d"><b>Ta</b></td>
+    <td class="d"><b>W</b></td>
+    <td class="d"><b>Re</b></td>
+    <td class="d"><b>Os</b></td>
+    <td class="d"><b>Ir</b></td>
+    <td class="d"><b>Pt</b></td>
+    <td class="d"><b>Au</b></td>
+    <td class="d"><b>Hg</b></td>
+    <td class="p"><b>Tl</b></td>
+    <td class="p"><b>Pb</b></td>
+    <td class="p"><b>Bi</b></td>
+    <td class="p"><b>Po</b></td>
+    <td class="p"><b>At</b></td>
+    <td class="p"><b>Rn</b></td>
+  </tr>
+  <tr>
+    <td class="s"><b>Fr</b></td>
+    <td class="s"><b>Ra</b></td>
+    <td class="d"><b></b></td> 
+    <td class="d"><b>Rf</b></td>
+    <td class="d"><b>Db</b></td>
+    <td class="d"><b>Sg</b></td>
+    <td class="d"><b>Bh</b></td>
+    <td class="d"><b>Hs</b></td>
+    <td class="d"><b>Mt</b></td>
+    <td class="d"><b>Ds</b></td>
+    <td class="d"><b>Rg</b></td>
+    <td class="d"><b>Cn</b></td>
+    <td class="p"><b>Nh</b></td>
+    <td class="p"><b>Fl</b></td>
+    <td class="p"><b>Mc</b></td>
+    <td class="p"><b>Lv</b></td>
+    <td class="p"><b>Ts</b></td>
+    <td class="p"><b>Og</b></td>
+  </tr>
+</table>
+<br>
+<!-- f-block elements -->
+<table border="1px" align="center" width="60%">
+  <tr>
+    <td class="f"><b>La</b></td>
+    <td class="f"><b>Ce</b></td>
+    <td class="f"><b>Pr</b></td>
+    <td class="f"><b>Nd</b></td>
+    <td class="f"><b>Pm</b></td>
+    <td class="f"><b>Sm</b></td>
+    <td class="f"><b>Eu</b></td>
+    <td class="f"><b>Gd</b></td>
+    <td class="f"><b>Tb</b></td>
+    <td class="f"><b>Dy</b></td>
+    <td class="f"><b>Ho</b></td>
+    <td class="f"><b>Er</b></td>
+    <td class="f"><b>Tm</b></td>
+    <td class="f"><b>Yb</b></td>
+    <td class="f"><b>Lu</b></td>
+    </tr>
+    <tr>
+    <td class="f"><b>Ac</b></td>
+    <td class="f"><b>Th</b></td>
+    <td class="f"><b>Pa</b></td>
+    <td class="f"><b>U</b></td>
+    <td class="f"><b>Np</b></td>
+    <td class="f"><b>Pu</b></td>
+    <td class="f"><b>Am</b></td>
+    <td class="f"><b>Cm</b></td>
+    <td class="f"><b>Bk</b></td>
+    <td class="f"><b>Cf</b></td>
+    <td class="f"><b>Es</b></td>
+    <td class="f"><b>Fm</b></td>
+    <td class="f"><b>Md</b></td>
+    <td class="f"><b>No</b></td>
+    <td class="f"><b>Lr</b></td>
+  </tr>
+</table>
+
+</body>
+</html>
